@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BudgetBuddy | Personal Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <h2 class="brand-logo">BudgetBuddy</h2>
+            <nav class="nav-links">
+                <a href="#" class="nav-item active">Dashboard</a>
+                <a href="#" class="nav-item">Categories</a>
+                <a href="#" class="nav-item">Reports</a>
+                <a href="#" class="nav-item">Settings</a>
+            </nav>
+        </aside>
+
+        <main class="content-body">
+            <header class="main-header">
+                <div class="user-info">
+                    <h1>Personal Expense Tracker</h1>
+                    <p>Overview of your monthly financial health</p>
+                </div>
+                <div class="profile-pill">
+                    <span class="user-initials">MS</span>
+                    <span class="user-name">M. Stella</span>
+                </div>
+            </header>
+
+            <section class="entry-section">
+                <h3>Add New Transaction</h3>
+                <form class="entry-form">
+                    <div class="input-group">
+                        <label>Amount (₹)</label>
+                        <input type="number" placeholder="Enter amount...">
+                    </div>
+                    <div class="input-group">
+                        <label>Category</label>
+                        <select>
+                            <option>Salary</option>
+                            <option>Food</option>
+                            <option>Transport</option>
+                            <option>Bills</option>
+                        </select>
+                    </div>
+                    <button type="button" class="add-btn">Add to Balance</button>
+                </form>
+            </section>
+
+            <section class="metrics-grid">
+                <div class="metric-card">
+                    <span class="label">Total Balance (Calculated)</span>
+                    <h2 class="val-success">₹45,200</h2>
+                    <p class="calc-hint">Base (₹27.7k) + Salary - Expenses</p>
+                </div>
+                <div class="metric-card">
+                    <span class="label">Monthly Income</span>
+                    <h2 class="val-success">+₹30,000</h2>
+                </div>
+                <div class="metric-card">
+                    <span class="label">Total Expenses</span>
+                    <h2 class="val-danger">-₹12,500</h2>
+                </div>
+                <div class="metric-card">
+                    <span class="label">Net Savings</span>
+                    <h2 class="val-warning">₹17,500</h2>
+                </div>
+            </section>
+
+            <div class="dashboard-layout">
+                <section class="breakdown-box">
+                    <h3>Spending Breakdown</h3>
+                    <div class="category-stat">
+                        <div class="stat-info"><span>Food</span> <span>80%</span></div>
+                        <div class="progress-bg">
+                            <div class="progress-fill danger" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="category-stat">
+                        <div class="stat-info"><span>Transport</span> <span>55%</span></div>
+                        <div class="progress-bg">
+                            <div class="progress-fill warning" style="width: 55%"></div>
+                        </div>
+                    </div>
+                    <div class="category-stat">
+                        <div class="stat-info"><span>Bills</span> <span>65%</span></div>
+                        <div class="progress-bg">
+                            <div class="progress-fill info" style="width: 65%"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="transactions-box">
+                    <h3>Recent Transactions</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Category</th>
+                                <th>Amount</th>
+                                <th>Type</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>20 Apr</td>
+                                <td>Food</td>
+                                <td class="val-danger">-₹500</td>
+                                <td>Expense</td>
+                            </tr>
+                            <tr>
+                                <td>19 Apr</td>
+                                <td>Salary</td>
+                                <td class="val-success">+₹30,000</td>
+                                <td>Income</td>
+                            </tr>
+                            <tr>
+                                <td>18 Apr</td>
+                                <td>Transport</td>
+                                <td class="val-danger">-₹200</td>
+                                <td>Expense</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
